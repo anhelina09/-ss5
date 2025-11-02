@@ -1,0 +1,195 @@
+
+body {
+  background-color: #3b3553;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  color: #3b3553;
+  padding: 15px 60px;
+}
+
+header .logo {
+  font-weight: 700;
+  font-size: 1.3em;
+  color: #c4b987;
+}
+
+nav a {
+  text-decoration: none;
+  color: #3b3553;
+  margin-left: 25px;
+  font-weight: 500;
+}
+
+
+nav a.active {
+  color: #a78bfa;
+}
+
+
+.plans {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.plans h1 {
+  font-size: 2.8em;
+  margin-bottom: 15px;
+}
+
+.plans p {
+  max-width: 600px;
+  margin: 0 auto 60px;
+  color: #d1d1d1;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.card {
+  width: 230px;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: transparent;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card-top {
+  background-color: #fff;
+  color: #3b3553;
+  padding: 25px 10px;
+  text-align: center;
+}
+
+.card-top h3 {
+  font-size: 1.1em;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.card-top h2 {
+  font-size: 2.4em;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.card-top span {
+  font-size: 0.8em;
+
+}
+
+
+.card-body {
+  padding: 25px 10px;
+  text-align: center;
+}
+
+.card-body ul {
+  list-style: none;
+  margin-bottom: 25px;
+  line-height: 1.8em;
+}
+
+button {
+  border: none;
+  font-weight: 600;
+  padding: 10px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+
+
+.purple .card-body {
+  background-color: #9f87e8;
+}
+
+.green .card-body {
+  background-color: #45c79a;
+}
+
+.blue .card-body {
+  background-color: #3498db;
+}
+
+.orange .card-body {
+  background-color: #f39c12;
+}
+
+.purple button {
+  background-color: #ffffff;
+  color: #9f87e8;
+}
+
+.purple button:hover {
+  background-color: #c3b3f1;
+}
+
+.green button {
+  background-color: #ffffff;
+  color: #45c79a;
+}
+
+.green button:hover {
+  background-color: #6ee6bc;
+}
+
+.blue button {
+  background-color: #ffffff;
+  color: #3498db;
+}
+
+.blue button:hover {
+  background-color: #77b6e0;
+}
+
+.orange button {
+  background-color: #ffffff;
+  color: #f39c12;
+}
+.orange button:hover {
+  background-color: #f5c475;
+}
+
+
+
+.purple .card-top h3,
+.purple .card-top h2,
+.purple .card-top span {
+  color: #9178e4;
+}
+
+.green .card-top h3,
+.green .card-top h2,
+.green .card-top span {
+  color: #49a788;
+}
+
+.blue .card-top h3,
+.blue .card-top h2,
+.blue .card-top span {
+  color: #378ec7;
+}
+
+.orange .card-top h3,
+.orange .card-top h2,
+.orange .card-top span {
+  color: #dc952a;
+}
+
+    
+    
+    
